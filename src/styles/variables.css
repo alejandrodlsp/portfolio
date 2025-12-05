@@ -1,0 +1,261 @@
+/* Variables CSS para el tema */
+:root,
+.dracula {
+  --bg-primary: #0f0f23;
+  --bg-secondary: #1a1a2e;
+  --bg-tertiary: #16213e;
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #e4e4e7;
+  --text-muted: #cbd5e1;
+  --text-dimmed: #64748b;
+  
+  --accent-primary: #ec4899;
+  --accent-secondary: #a855f7;
+  --accent-tertiary: #8b5cf6;
+  --accent-success: #10b981;
+  
+  /* Colores adicionales para consistencia */
+  --purple-light: #bd93f9;
+  --pink-light: #ff79c6;
+  --yellow-light: #f1fa8c;
+  --green-light: #50fa7b;
+  --red-light: #ff5555;
+  --cyan-light: #8be9fd;
+  
+  /* Colores del terminal */
+  --terminal-bg: #282a36;
+  --terminal-header: #44475a;
+  --terminal-border: #6272a4;
+  --terminal-text: #f8f8f2;
+  
+  /* Backgrounds semi-transparentes */
+  --bg-card: rgba(139, 92, 246, 0.05);
+  --bg-card-hover: rgba(139, 92, 246, 0.08);
+  --bg-success-subtle: rgba(16, 185, 129, 0.05);
+  --bg-success-hover: rgba(16, 185, 129, 0.08);
+  --bg-primary-subtle: rgba(236, 72, 153, 0.05);
+  --bg-primary-hover: rgba(236, 72, 153, 0.1);
+  --bg-terminal: linear-gradient(135deg, rgba(189, 147, 249, 0.15) 0%, rgba(255, 121, 198, 0.1) 100%);
+  --bg-modal: rgba(15, 15, 35, 0.9);
+  
+  /* Bordes */
+  --border-subtle: rgba(139, 92, 246, 0.15);
+  --border-hover: rgba(139, 92, 246, 0.25);
+  --border-accent: rgba(139, 92, 246, 0.3);
+  --border-success: rgba(16, 185, 129, 0.15);
+  --border-success-hover: rgba(16, 185, 129, 0.25);
+  
+  /* Sombras */
+  --shadow-glow: 0 0 20px rgba(236, 72, 153, 0.3);
+  --shadow-card: 0 8px 32px rgba(16, 185, 129, 0.1);
+  --shadow-terminal: 0 8px 32px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --shadow-button: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-purple: 0 10px 40px rgba(189, 147, 249, 0.2);
+  --shadow-modal: 0 20px 60px rgba(0, 0, 0, 0.3);
+  
+  /* Text shadows */
+  --text-shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --text-glow-success: 0 0 5px rgba(80, 250, 123, 0.3);
+  --text-glow-purple: 0 0 5px rgba(189, 147, 249, 0.2);
+  --text-glow-yellow: 0 0 5px rgba(241, 250, 140, 0.2);
+  
+  /* Fuentes */
+  --font-mono: 'Fira Code', 'JetBrains Mono', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+  
+  /* Transiciones */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Cyberpunk Theme */
+.cyberpunk {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #1a0f1a;
+  --bg-tertiary: #2d1b3d;
+  
+  --text-primary: #ffffff;
+  --text-secondary: #ff006e;
+  --text-muted: #ffbe0b;
+  --text-dimmed: #8a2be2;
+  
+  --accent-primary: #ff006e;
+  --accent-secondary: #ffbe0b;
+  --accent-tertiary: #00f5ff;
+  --accent-success: #00ff41;
+  
+  --purple-light: #8a2be2;
+  --pink-light: #ff006e;
+  --yellow-light: #ffbe0b;
+  --green-light: #00ff41;
+  --red-light: #ff073a;
+  --cyan-light: #00f5ff;
+  
+  --terminal-bg: #0a0a0f;
+  --terminal-header: #1a0f1a;
+  --terminal-border: #ff006e;
+  --terminal-text: #ffffff;
+  
+  --bg-card: rgba(255, 0, 110, 0.05);
+  --bg-card-hover: rgba(255, 0, 110, 0.08);
+  --bg-success-subtle: rgba(0, 255, 65, 0.05);
+  --bg-success-hover: rgba(0, 255, 65, 0.08);
+  --bg-primary-subtle: rgba(255, 190, 11, 0.05);
+  --bg-primary-hover: rgba(255, 190, 11, 0.1);
+  --bg-terminal: linear-gradient(135deg, rgba(255, 0, 110, 0.15) 0%, rgba(0, 245, 255, 0.1) 100%);
+  --bg-modal: rgba(10, 10, 15, 0.9);
+  
+  --border-subtle: rgba(255, 0, 110, 0.15);
+  --border-hover: rgba(255, 0, 110, 0.25);
+  --border-accent: rgba(255, 0, 110, 0.3);
+  --border-success: rgba(0, 255, 65, 0.15);
+  --border-success-hover: rgba(0, 255, 65, 0.25);
+  
+  --shadow-glow: 0 0 20px rgba(255, 0, 110, 0.4);
+  --shadow-card: 0 8px 32px rgba(0, 255, 65, 0.1);
+  --shadow-terminal: 0 8px 32px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --shadow-button: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-purple: 0 10px 40px rgba(255, 0, 110, 0.3);
+  --shadow-modal: 0 20px 60px rgba(0, 0, 0, 0.3);
+  
+  /* Text shadows */
+  --text-shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --text-glow-success: 0 0 5px rgba(0, 255, 65, 0.4);
+  --text-glow-purple: 0 0 5px rgba(255, 0, 110, 0.4);
+  --text-glow-yellow: 0 0 5px rgba(255, 190, 11, 0.4);
+  
+  /* Fuentes */
+  --font-mono: 'Fira Code', 'JetBrains Mono', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+  
+  /* Transiciones */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Ocean Theme */
+.ocean {
+  --bg-primary: #0b1426;
+  --bg-secondary: #162447;
+  --bg-tertiary: #1f4068;
+  
+  --text-primary: #e8f4fd;
+  --text-secondary: #a8dadc;
+  --text-muted: #457b9d;
+  --text-dimmed: #1d3557;
+  
+  --accent-primary: #4facfe;
+  --accent-secondary: #00f2fe;
+  --accent-tertiary: #43e97b;
+  --accent-success: #06ffa5;
+  
+  --purple-light: #6c5ce7;
+  --pink-light: #fd79a8;
+  --yellow-light: #fdcb6e;
+  --green-light: #00b894;
+  --red-light: #e84393;
+  --cyan-light: #00cec9;
+  
+  --terminal-bg: #0b1426;
+  --terminal-header: #162447;
+  --terminal-border: #4facfe;
+  --terminal-text: #e8f4fd;
+  
+  --bg-card: rgba(79, 172, 254, 0.05);
+  --bg-card-hover: rgba(79, 172, 254, 0.08);
+  --bg-success-subtle: rgba(6, 255, 165, 0.05);
+  --bg-success-hover: rgba(6, 255, 165, 0.08);
+  --bg-primary-subtle: rgba(0, 242, 254, 0.05);
+  --bg-primary-hover: rgba(0, 242, 254, 0.1);
+  --bg-terminal: linear-gradient(135deg, rgba(79, 172, 254, 0.15) 0%, rgba(67, 233, 123, 0.1) 100%);
+  --bg-modal: rgba(11, 20, 38, 0.9);
+  
+  --border-subtle: rgba(79, 172, 254, 0.15);
+  --border-hover: rgba(79, 172, 254, 0.25);
+  --border-accent: rgba(79, 172, 254, 0.3);
+  --border-success: rgba(6, 255, 165, 0.15);
+  --border-success-hover: rgba(6, 255, 165, 0.25);
+  
+  --shadow-glow: 0 0 20px rgba(79, 172, 254, 0.3);
+  --shadow-card: 0 8px 32px rgba(6, 255, 165, 0.1);
+  --shadow-terminal: 0 8px 32px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --shadow-button: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-purple: 0 10px 40px rgba(79, 172, 254, 0.2);
+  --shadow-modal: 0 20px 60px rgba(0, 0, 0, 0.3);
+  
+  /* Text shadows */
+  --text-shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --text-glow-success: 0 0 5px rgba(6, 255, 165, 0.3);
+  --text-glow-purple: 0 0 5px rgba(79, 172, 254, 0.3);
+  --text-glow-yellow: 0 0 5px rgba(253, 203, 110, 0.3);
+  
+  /* Fuentes */
+  --font-mono: 'Fira Code', 'JetBrains Mono', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+  
+  /* Transiciones */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Sunset Theme */
+.sunset {
+  --bg-primary: #1a1412;
+  --bg-secondary: #2d1f1a;
+  --bg-tertiary: #3d2a22;
+  
+  --text-primary: #fef5f0;
+  --text-secondary: #f4d0a7;
+  --text-muted: #d4a574;
+  --text-dimmed: #a67c52;
+  
+  --accent-primary: #ff7b94;
+  --accent-secondary: #ffab76;
+  --accent-tertiary: #ffeaa7;
+  --accent-success: #6dd5ed;
+  
+  --purple-light: #d19fe8;
+  --pink-light: #ff9fb2;
+  --yellow-light: #fff2cc;
+  --green-light: #7bdcb5;
+  --red-light: #ff8787;
+  --cyan-light: #87ceeb;
+  
+  --terminal-bg: #1a1412;
+  --terminal-header: #2d1f1a;
+  --terminal-border: #ff7b94;
+  --terminal-text: #fef5f0;
+  
+  --bg-card: rgba(255, 123, 148, 0.05);
+  --bg-card-hover: rgba(255, 123, 148, 0.08);
+  --bg-success-subtle: rgba(109, 213, 237, 0.05);
+  --bg-success-hover: rgba(109, 213, 237, 0.08);
+  --bg-primary-subtle: rgba(255, 171, 118, 0.05);
+  --bg-primary-hover: rgba(255, 171, 118, 0.1);
+  --bg-terminal: linear-gradient(135deg, rgba(255, 123, 148, 0.15) 0%, rgba(255, 234, 167, 0.1) 100%);
+  --bg-modal: rgba(26, 20, 18, 0.9);
+  
+  --border-subtle: rgba(255, 123, 148, 0.15);
+  --border-hover: rgba(255, 123, 148, 0.25);
+  --border-accent: rgba(255, 123, 148, 0.3);
+  --border-success: rgba(109, 213, 237, 0.15);
+  --border-success-hover: rgba(109, 213, 237, 0.25);
+  
+  --shadow-glow: 0 0 20px rgba(255, 123, 148, 0.3);
+  --shadow-card: 0 8px 32px rgba(109, 213, 237, 0.1);
+  --shadow-terminal: 0 8px 32px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --shadow-button: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-purple: 0 10px 40px rgba(255, 123, 148, 0.2);
+  --shadow-modal: 0 20px 60px rgba(0, 0, 0, 0.3);
+  
+  /* Text shadows */
+  --text-shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --text-glow-success: 0 0 5px rgba(109, 213, 237, 0.3);
+  --text-glow-purple: 0 0 5px rgba(255, 123, 148, 0.3);
+  --text-glow-yellow: 0 0 5px rgba(255, 234, 167, 0.3);
+  
+  /* Fuentes */
+  --font-mono: 'Fira Code', 'JetBrains Mono', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+  
+  /* Transiciones */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}

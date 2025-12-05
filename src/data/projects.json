@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "kotolearn",
+    "fullName": "Kotolearn - Japanese Learning Platform",
+    "description": "Comprehensive platform for learning Japanese vocabulary with AI-powered imports and interactive tests.",
+    "content": "# Kotolearn - Japanese Learning Platform\n\nComprehensive platform for learning Japanese vocabulary with AI-powered imports and interactive tests.\n\n## Features\n- Create and organize Japanese vocabulary sets\n- Smart folders to categorize by topic or difficulty  \n- Hiragana and Katakana practice tools\n- AI-powered vocabulary import with OpenAI integration\n- Interactive vocabulary tests and quizzes\n- Subscription management and billing via Stripe\n- Background jobs for notifications and progress tracking\n- Responsive UI built with Tailwind CSS\n\n## Technologies\n- Ruby on Rails 7.0.8\n- Vue.js with Stimulus and Turbo\n- PostgreSQL database\n- Stripe payment processing\n- OpenAI API integration\n- Tailwind CSS for styling\n\n## Links\n- Live Demo: https://kotolearn.com\n- Status: Production\n\nThis platform combines modern web technologies with AI to create an intuitive \nJapanese learning experience, featuring both traditional study methods and \ninnovative AI-powered vocabulary acquisition.",
+    "terminalOutput": "{\n  \"name\": \"kotolearn\",\n  \"dependencies\": {\n    \"rails\": \"7.0.8\",\n    \"stripe\": \"^8.0\",\n    \"openai\": \"^4.0\"\n  }\n}",
+    "tags": ["Ruby on Rails", "Tailwind CSS", "PostgreSQL", "Stripe", "OpenAI", "Stimulus", "Turbo"],
+    "features": [
+      "Create and organize Japanese vocabulary sets",
+      "Smart folders to categorize by topic or difficulty",
+      "Hiragana and Katakana practice tools",
+      "AI-powered vocabulary import with OpenAI integration",
+      "Interactive vocabulary tests and quizzes",
+      "Subscription management and billing via Stripe",
+      "Background jobs for notifications and progress tracking",
+      "Responsive UI built with Tailwind CSS"
+    ],
+    "links": {
+      "demo": "https://kotolearn.com"
+    }
+  },
+  {
+    "id": 2,
+    "name": "merlin-jl",
+    "fullName": "Merlin - Julia Game Engine API",
+    "description": "Game engine API built in Julia for creating 3D applications and games, featuring window management, event handling, and scene/entity management.",
+    "content": "# Merlin.jl - Julia Game Engine API\n\nGame engine API built in Julia for creating 3D applications and games, \nfeaturing window management, event handling, and scene/entity management.\n\n## Features\n- Create applications and window contexts with custom parameters\n- Event handling system with dynamic input pooling\n- Scene creation and entity management with renderable components\n- Load scenes programmatically or from JSON definitions\n- Support for custom shaders and renderable primitives\n- Camera management with perspective cameras\n- Flexible application lifecycle callbacks: onStart, onUpdate, onRender, onShutdown, onEvent\n- Designed as final-year project for Computer Games Development\n\n## Technologies\n- Julia programming language\n- ModernGL 1.2 for OpenGL bindings\n- GLFW 3.3 for window management\n- 3D Graphics and rendering pipeline\n\n## Repository\nhttps://github.com/alejandrodlsp/Merlin.jl\n\nThis project showcases advanced Julia programming and computer graphics \nconcepts, demonstrating engine design principles and 3D application development.",
+    "terminalOutput": "{\n  \"name\": \"Merlin\",\n  \"version\": \"0.1.0\",\n  \"deps\": {\n    \"ModernGL\": \"1.2\",\n    \"GLFW\": \"3.3\"\n  }\n}",
+    "tags": ["Julia", "Game Engine", "3D Graphics", "ModernGL", "GLFW"],
+    "features": [
+      "Create applications and window contexts with custom parameters",
+      "Event handling system with dynamic input pooling",
+      "Scene creation and entity management with renderable components",
+      "Load scenes programmatically or from JSON definitions",
+      "Support for custom shaders and renderable primitives",
+      "Camera management with perspective cameras",
+      "Flexible application lifecycle callbacks: onStart, onUpdate, onRender, onShutdown, onEvent",
+      "Designed as a final-year project for Computer Games Development, showcasing engine design in Julia"
+    ],
+    "links": {
+      "repo": "https://github.com/alejandrodlsp/Merlin.jl"
+    }
+  },
+  {
+    "id": 3,
+    "name": "grogu-bot",
+    "fullName": "Grogu Bot - Discord Bot",
+    "description": "Feature-rich Discord bot built with Python (discord.py), supporting moderation, utility commands, music playback, and custom server settings.",
+    "content": "# Grogu Bot\n\nDiscord bot built with Python (discord.py) featuring:\n- Moderation commands (kick, ban, unban)\n- Music playback with Lavalink\n- Utility commands and custom server settings\n- Command logging and aliases\n\nRepository: https://github.com/alejandrodlsp/grogu-bot\nLanguage: Python\nFramework: discord.py",
+    "terminalOutput": "{\n  \"name\": \"grogu-bot\",\n  \"dependencies\": {\n    \"discord.py\": \"2.3.2\",\n    \"lavalink\": \"^4.0\"\n  }\n}",
+    "tags": ["Python", "discord.py", "Discord Bot", "Music Bot", "Moderation"],
+    "features": [
+      "Administrator commands: Kick, Ban, Unban",
+      "Utility commands: Clear messages, Ping, Change server prefix",
+      "Music playback with Play, Pause, Resume, Shuffle, Queue, Skip, Repeat...",
+      "Cycling presence messages to engage users",
+      "Custom server-based prefixes and command aliases",
+      "Command logging for moderation",
+      "Integration with Lavalink audio server for music playback"
+    ],
+    "links": {
+      "repo": "https://github.com/alejandrodlsp/grogu-bot"
+    }
+  },
+  {
+    "id": 4,
+    "name": "braudio",
+    "fullName": "brAudio - Lightweight Audio Library",
+    "description": "Custom C++ audio library built on FMOD for 3D audio management and media control for my game engine.",
+    "content": "# brAudio - Lightweight Audio Library\n\nCustom C++ audio library built on FMOD for 3D audio management and media control for my game engine.\n\n## Features\n- Load and stream audio files\n- Create and manage audio sources with pitch, volume, looping, and 3D positioning\n- Organize audio into groups for master, SFX, or custom control\n- Play, pause, mute, and resume audio dynamically\n- Support for parent-child audio group hierarchy\n\n## Technologies\n- C++ programming language\n- FMOD audio engine\n- CMake build system\n- Cross-platform development\n\n## Repository\nhttps://github.com/alejandrodlsp/brAudio\n\nThis library demonstrates advanced C++ programming and audio engine \nintegration, providing a clean API for game audio management.",
+    "terminalOutput": "{\n  \"name\": \"brAudio\",\n  \"version\": \"1.0.0\",\n  \"dependencies\": {\n    \"FMOD\": \"2.02\",\n    \"cmake\": \">=3.20\"\n  }\n}",
+    "tags": ["C++", "FMOD", "3D Audio", "Game Engine", "Audio Programming"],
+    "features": [
+      "Load and stream audio files",
+      "Create and manage audio sources with pitch, volume, looping, and 3D positioning",
+      "Organize audio into groups for master, SFX, or custom control",
+      "Play, pause, mute, and resume audio dynamically",
+      "Support for parent-child audio group hierarchy"
+    ],
+    "links": {
+      "repo": "https://github.com/alejandrodlsp/brAudio"
+    }
+  }
+]
