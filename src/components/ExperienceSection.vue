@@ -29,42 +29,12 @@
 
 <script setup>
 import { ref, computed } from 'vue'
+import experienceData from '../data/experience.json'
 
 const showAll = ref(false)
 const maxInitialItems = 3
 
-const experience = ref([
-    {
-    company: 'Tirant lo Blanch',
-    position: 'Senior Software Developer / Development Team Lead',
-    period: 'Jun 2024 - Present',
-    description: 'Leading development of a LegalTech platform using Ruby on Rails and Vue.js, integrating AI, automation, and high-quality content to optimize user experience and platform performance.'
-    },
-    {
-    company: 'Advarra',
-    position: 'Senior Software Consultant / Senior Full Stack Engineer',
-    period: 'Sep 2023 - Feb 2025',
-    description: 'Developed and maintained web applications with Ruby on Rails and Vue.js, delivering reliable back-end services and transforming Figma designs into functional front-end interfaces.'
-    },
-    {
-    company: 'Avid Gaming',
-    position: 'Senior Ruby Developer',
-    period: 'Feb 2023 - Sep 2023',
-    description: 'Built and maintained scalable backend systems and APIs for an e-gaming platform, ensuring high performance, security, and cross-team collaboration.'
-    },
-    {
-    company: 'Advarra',
-    position: 'Junior Software Engineer',
-    period: 'Jan 2021 - Feb 2023',
-    description: 'Worked on Ruby on Rails and Vue.js applications, contributing to full-stack development and supporting software maintenance and improvements.'
-    },
-    {
-    company: 'Advarra',
-    position: 'Automated Test Engineer Intern',
-    period: 'Apr 2019 - Jul 2019',
-    description: 'Created and maintained automated test frameworks using Robot Framework and Python, ensuring software quality and assisting in bug resolution.'
-    }
-])
+const experience = ref(experienceData)
 
 const displayedExperience = computed(() => {
   return showAll.value ? experience.value : experience.value.slice(0, maxInitialItems)
@@ -178,11 +148,12 @@ const toggleShowMore = () => {
 
 .show-more-link .arrow {
   transition: transform 0.3s ease;
+  transform: rotate(90deg);
   font-size: 0.8rem;
 }
 
 .show-more-link .arrow.rotated {
-  transform: rotate(90deg);
+  transform: rotate(-90deg);
 }
 
 @media (max-width: 768px) {

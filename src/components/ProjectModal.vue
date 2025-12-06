@@ -5,7 +5,6 @@
         <div class="modal-container" @click.stop>
           <div class="modal-header">
             <div class="modal-title">
-              <span class="modal-icon">📁</span>
               <h2>{{ project.name }}</h2>
             </div>
             <button class="close-button" @click="closeModal" aria-label="Cerrar modal">
@@ -91,14 +90,12 @@ const closeModal = () => {
   emit('close')
 }
 
-// Close modal on Escape key
 const handleKeydown = (event) => {
   if (event.key === 'Escape') {
     closeModal()
   }
 }
 
-// Add/remove event listener when modal shows/hides
 watch(() => props.show, (newValue) => {
   if (newValue) {
     document.addEventListener('keydown', handleKeydown)
@@ -109,7 +106,6 @@ watch(() => props.show, (newValue) => {
   }
 })
 
-// Cleanup on unmount
 onUnmounted(() => {
   document.removeEventListener('keydown', handleKeydown)
   document.body.style.overflow = ''
@@ -166,7 +162,7 @@ import { watch, onUnmounted } from 'vue'
 }
 
 .modal-title h2 {
-  color: var(--accent-success);
+  color: var(--terminal-text);
   font-size: 1.5rem;
   font-weight: 600;
   margin: 0;
@@ -229,7 +225,7 @@ import { watch, onUnmounted } from 'vue'
 }
 
 .feature-bullet {
-  color: var(--accent-success);
+  color: var(--terminal-text);
   font-weight: bold;
 }
 
@@ -241,7 +237,7 @@ import { watch, onUnmounted } from 'vue'
 
 .tag {
   background: var(--bg-card);
-  color: var(--purple-light);
+  color: var(--terminal-text);
   padding: 0.25rem 0.75rem;
   border-radius: 4px;
   font-size: 0.8rem;
@@ -279,7 +275,6 @@ import { watch, onUnmounted } from 'vue'
   font-size: 0.9rem;
 }
 
-/* Modal Transitions */
 .modal-enter-active,
 .modal-leave-active {
   transition: all 0.3s ease;
@@ -295,7 +290,6 @@ import { watch, onUnmounted } from 'vue'
   transform: scale(0.9) translateY(-20px);
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .modal-overlay {
     padding: 1rem;

@@ -5,7 +5,7 @@
       <span class="prompt-text">whoami</span>
     </div>
     <h1 class="name">
-      <span class="highlight">Alejandro</span> De los Santos
+      <TerminalTypingName />
     </h1>
     <p class="description">
       > Senior Software Engineer | Ruby on Rails Specialist | Vue.js Passionate
@@ -32,6 +32,10 @@
     </div>
   </header>
 </template>
+
+<script setup>
+import TerminalTypingName from './TerminalTypingName.vue'
+</script>
 
 <style scoped>
 .header {

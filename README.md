@@ -1,38 +1,52 @@
-# portfolio
+# Alejandro De los Santos - Portfolio
 
-This template should help get you started developing with Vue 3 in Vite.
+This respository holds my portfolio website where I showcase my experience and most notable projects.
 
-## Recommended IDE Setup
+## A Bit About Me
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Senior Software Engineer with 5+ years of experience specializing in Ruby on Rails and Vue.js development. Currently building cutting-edge LegalTech solutions at Tirant lo Blanch, where I integrate AI and automation to optimize legal workflows and enhance user experiences.
 
-## Recommended Browser Setup
+I'm passionate about creating elegant, performant web applications with clean code and modern architecture. My expertise lies in transforming complex problems into intuitive user experiences and leading development teams to deliver high-quality solutions.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Getting Started
 
-## Customize configuration
+Why you would need to run my portfolio? I don´t know, bit in case you do; here´s how you would.
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### Prerequisites
 
-## Project Setup
+- Node.js (version 20.19.0 or higher, or 22.12.0+)
+- npm package manager
 
-```sh
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/alejandrodlsp/portfolio.git
+cd portfolio
+```
+
+2. Install dependencies:
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
-
-```sh
+3. Start the development server:
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+4. Open your browser and navigate to `http://localhost:5173`
 
-```sh
-npm run build
-```
+### Available Scripts
+
+- `npm run dev` - Start development server with hot-reload
+- `npm run build` - Build the project for production
+- `npm run preview` - Preview the production build locally
+
+## Contact & Links
+
+- **GitHub**: [github.com/alejandrodlsp](https://github.com/alejandrodlsp)
+- **LinkedIn**: [linkedin.com/in/alejandro-de-los-santos-puerto](https://www.linkedin.com/in/alejandro-de-los-santos-puerto/)
+- **Email**: alejandrodlsp@hotmail.es
+
+Built with Vue.js <3

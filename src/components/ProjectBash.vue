@@ -203,7 +203,6 @@ const props = defineProps({
   margin-left: 2rem;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .bash-container {
     padding: 1rem;

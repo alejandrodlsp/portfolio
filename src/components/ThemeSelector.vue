@@ -1,18 +1,15 @@
 <template>
   <div class="theme-selector" :class="{ expanded: isExpanded }" @mouseenter="expand" @mouseleave="collapse">
-    <!-- Flecha que aparece cuando está colapsado, dentro del contenedor -->
     <div class="collapse-arrow" v-if="!isExpanded">
       <span class="arrow-icon">▶</span>
     </div>
-    
-    <!-- Indicator que siempre se ve afuera -->
+
     <div class="theme-indicator">
       <div class="indicator-dots">
         <div class="dot" v-for="n in 4" :key="n"></div>
       </div>
     </div>
-    
-    <!-- Botones de tema que se muestran al expandir -->
+
     <div class="theme-buttons">
       <div 
         v-for="theme in themes" 
@@ -80,22 +77,22 @@ onMounted(() => {
 <style scoped>
 .theme-selector {
   position: fixed;
-  left: -80px; /* Más pequeño y oculto */
+  left: -80px;
   top: 50%;
   transform: translateY(-50%);
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: rgba(0, 0, 0, 0.7); /* Menos opaco */
-  backdrop-filter: blur(8px); /* Menos blur */
-  border-radius: 0 8px 8px 0; /* Bordes más pequeños */
-  border: 1px solid rgba(255, 255, 255, 0.05); /* Borde más sutil */
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); /* Sombra más sutil */
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  border-radius: 0 8px 8px 0;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
   z-index: 1000;
-  transition: all 0.3s ease; /* Animación más rápida */
+  transition: all 0.3s ease;
   overflow: hidden;
-  width: 100px; /* Más angosto */
-  padding: 12px 0; /* Menos padding */
+  width: 100px;
+  padding: 12px 0;
 }
 
 .theme-selector.expanded {
@@ -105,41 +102,41 @@ onMounted(() => {
 
 .collapse-arrow {
   position: absolute;
-  right: 4px; /* Más hacia afuera */
+  right: 4px;
   top: 50%;
   transform: translateY(-50%);
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 24px; /* Más grande */
-  height: 24px; /* Más grande */
+  width: 24px;
+  height: 24px;
   z-index: 1001;
 }
 
 .arrow-icon {
-  font-size: 16px; /* Más grande: de 12px a 16px */
+  font-size: 16px;
   color: var(--accent-primary);
-  opacity: 0.9; /* Un poco más visible */
+  opacity: 0.9;
   transition: all 0.3s ease;
   font-weight: bold;
-  text-shadow: 0 0 6px rgba(255, 255, 255, 0.4); /* Más brillo */
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.4);
 }
 
 .theme-selector:hover .arrow-icon {
   opacity: 1;
   color: var(--accent-secondary);
-  text-shadow: 0 0 12px var(--accent-primary); /* Más brillo en hover */
-  transform: translateX(3px); /* Más movimiento hacia afuera */
-  font-size: 18px; /* Crece un poco en hover */
+  text-shadow: 0 0 12px var(--accent-primary);
+  transform: translateX(3px);
+  font-size: 18px;
 }
 
 .theme-indicator {
   position: absolute;
-  right: -16px; /* Indicador más pequeño */
+  right: -16px;
   top: 50%;
   transform: translateY(-50%);
-  width: 16px; /* Más pequeño */
-  height: 40px; /* Más pequeño */
+  width: 16px;
+  height: 40px; 
   background: rgba(0, 0, 0, 0.8);
   backdrop-filter: blur(8px);
   border-radius: 0 8px 8px 0;
@@ -149,42 +146,42 @@ onMounted(() => {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: all 0.2s ease; /* Más rápido */
+  transition: all 0.2s ease;
 }
 
 .theme-selector:hover .theme-indicator {
-  background: rgba(255, 255, 255, 0.05); /* Menos cambio */
-  transform: translateY(-50%) translateX(1px); /* Movimiento más sutil */
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-50%) translateX(1px);
 }
 
 .indicator-dots {
   display: flex;
   flex-direction: column;
-  gap: 2px; /* Menos espacio */
+  gap: 2px;
   align-items: center;
 }
 
 .dot {
-  width: 3px; /* Más pequeños */
+  width: 3px;
   height: 3px;
   border-radius: 50%;
   background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary));
-  opacity: 0.5; /* Menos visible */
+  opacity: 0.5;
   transition: all 0.2s ease;
 }
 
 .theme-selector:hover .dot {
-  opacity: 0.8; /* Menos cambio */
-  transform: scale(1.1); /* Menos crecimiento */
+  opacity: 0.8;
+  transform: scale(1.1);
 }
 
 .theme-buttons {
   display: flex;
   flex-direction: column;
-  gap: 8px; /* Menos espacio */
-  padding: 0 16px; /* Menos padding */
+  gap: 8px;
+  padding: 0 16px;
   opacity: 0;
-  transform: translateX(-10px); /* Menos movimiento */
+  transform: translateX(-10px);
   transition: all 0.3s ease;
 }
 
@@ -194,26 +191,26 @@ onMounted(() => {
 }
 
 .theme-button {
-  width: 20px; /* Más pequeños */
+  width: 20px;
   height: 20px;
-  border-radius: 4px; /* Bordes más pequeños */
+  border-radius: 4px;
   cursor: pointer;
-  transition: all 0.2s ease; /* Más rápido */
-  border: 1px solid transparent; /* Borde más sutil */
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
   position: relative;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); /* Sombra más sutil */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
 }
 
 .theme-button:hover {
-  transform: scale(1.05); /* Menos crecimiento */
-  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.1); /* Menos brillo */
+  transform: scale(1.05);
+  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.1);
   border-color: rgba(255, 255, 255, 0.2);
 }
 
 .theme-button.active {
-  border-color: rgba(255, 255, 255, 0.6); /* Menos visible */
-  box-shadow: 0 0 8px rgba(255, 255, 255, 0.2); /* Menos brillo */
-  transform: scale(1.02); /* Menos crecimiento */
+  border-color: rgba(255, 255, 255, 0.6); 
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.2);
+  transform: scale(1.02); 
 }
 
 .theme-button.active::after {
@@ -222,12 +219,12 @@ onMounted(() => {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 4px; /* Más pequeño */
+  width: 4px;
   height: 4px;
   background: white;
   border-radius: 50%;
-  opacity: 0.8; /* Menos visible */
-  animation: subtle-pulse 3s infinite; /* Más lento y sutil */
+  opacity: 0.8; 
+  animation: subtle-pulse 3s infinite;
 }
 
 @keyframes subtle-pulse {
@@ -237,13 +234,12 @@ onMounted(() => {
   }
   50% {
     opacity: 0.6;
-    transform: translate(-50%, -50%) scale(1.1); /* Menos movimiento */
+    transform: translate(-50%, -50%) scale(1.1);
   }
 }
 
-/* Animaciones más sutiles */
 .theme-selector.expanded .theme-button:nth-child(1) {
-  transition-delay: 0.05s; /* Más rápido */
+  transition-delay: 0.05s;
 }
 .theme-selector.expanded .theme-button:nth-child(2) {
   transition-delay: 0.08s;

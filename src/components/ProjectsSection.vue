@@ -29,7 +29,6 @@
       </div>
     </div>
 
-    <!-- Project Modal -->
     <ProjectModal 
       :show="showModal" 
       :project="selectedProject"
@@ -47,7 +46,6 @@ import projectsData from '../data/projects.json'
 const showModal = ref(false)
 const selectedProject = ref({})
 
-// Transform projects data to match the expected format
 const projects = ref(projectsData.map(project => ({
   id: project.id,
   name: project.fullName,
@@ -142,7 +140,7 @@ const closeModal = () => {
 }
 
 .project-name {
-  color: var(--accent-success);
+  color: var(--terminal-text);
   font-size: 1.2rem;
   font-weight: 600;
   margin: 0;

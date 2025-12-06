@@ -89,8 +89,8 @@ const goToPortfolio = () => {
   top: 2rem;
   left: 2rem;
   z-index: 100;
-  background: rgba(16, 185, 129, 0.1);
-  border: 1px solid rgba(16, 185, 129, 0.2);
+  background: var(--bg-success-subtle);
+  border: 1px solid var(--border-success);
   border-radius: 12px;
   width: 48px;
   height: 48px;
@@ -100,17 +100,17 @@ const goToPortfolio = () => {
   color: var(--accent-success);
   font-size: 1.2rem;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: var(--transition-smooth);
   backdrop-filter: blur(10px);
   opacity: 0.7;
 }
 
 .back-arrow:hover {
   opacity: 1;
-  background: rgba(16, 185, 129, 0.15);
-  border-color: rgba(16, 185, 129, 0.4);
+  background: var(--bg-success-hover);
+  border-color: var(--border-success-hover);
   transform: translateX(-3px) scale(1.05);
-  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.2);
+  box-shadow: var(--shadow-card);
 }
 
 .back-arrow span {
@@ -136,17 +136,17 @@ const goToPortfolio = () => {
   align-items: center;
   justify-content: center;
   box-shadow: 
-    0 8px 25px rgba(16, 185, 129, 0.3),
-    0 0 0 0 rgba(16, 185, 129, 0.5);
-  transition: all 0.3s ease;
+    var(--shadow-card),
+    0 0 0 0 var(--bg-success-subtle);
+  transition: var(--transition-smooth);
   animation: pulse 2s infinite;
 }
 
 .floating-btn:hover {
   transform: translateY(-3px) scale(1.1);
   box-shadow: 
-    0 15px 35px rgba(16, 185, 129, 0.4),
-    0 0 0 10px rgba(16, 185, 129, 0.1);
+    var(--shadow-purple),
+    0 0 0 10px var(--bg-success-subtle);
   animation: none;
 }
 
@@ -157,18 +157,18 @@ const goToPortfolio = () => {
 @keyframes pulse {
   0% {
     box-shadow: 
-      0 8px 25px rgba(16, 185, 129, 0.3),
-      0 0 0 0 rgba(16, 185, 129, 0.5);
+      var(--shadow-card),
+      0 0 0 0 var(--bg-success-subtle);
   }
   70% {
     box-shadow: 
-      0 8px 25px rgba(16, 185, 129, 0.3),
-      0 0 0 15px rgba(16, 185, 129, 0);
+      var(--shadow-card),
+      0 0 0 15px transparent;
   }
   100% {
     box-shadow: 
-      0 8px 25px rgba(16, 185, 129, 0.3),
-      0 0 0 0 rgba(16, 185, 129, 0);
+      var(--shadow-card),
+      0 0 0 0 transparent;
   }
 }
 
